@@ -15,4 +15,4 @@ version = "LjqlbRAO"
 [option]
 optional = true
 default = false
-description = "Disable if you're having issues"
+description = "Enable if using a VR headset OR if you want to see players in VR with real-life movement"

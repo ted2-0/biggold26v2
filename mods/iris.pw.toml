@@ -15,4 +15,4 @@ version = "KduFYu4t"
 [option]
 optional = true
 default = false
-description = "Disable if you're having issues"
+description = "Only enable if you want to use shaders\n\n(If you enable this, make sure to also enable Enhanced Celestials 2: Shader Support)"

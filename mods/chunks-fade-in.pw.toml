@@ -14,5 +14,5 @@ version = "XmAhOrYE"
 
 [option]
 optional = true
-description = "Broken with DH for now"
+description = "Use this if not using Distant Horizons\n\n(They are not compatible)"
 default = true

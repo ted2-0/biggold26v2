@@ -15,4 +15,4 @@ version = "O9q6ZstV"
 [option]
 optional = true
 default = false
-description = "Disable if you're having issues (requires ViveCraft)"
+description = "Enable if using a VR headset with Vivecraft\n(Not needed if not using a VR headset)\n\n(Better support for mods like Jade)"
