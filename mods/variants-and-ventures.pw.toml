@@ -1,13 +1,13 @@
 name = "Variants&Ventures"
-filename = "variantsandventures-neoforge-1.0.28+mc1.21.1.jar"
+filename = "variantsandventures-neoforge-1.0.30+mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lNDRiXkY/versions/FIBENnpb/variantsandventures-neoforge-1.0.28%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/lNDRiXkY/versions/Efvt97uC/variantsandventures-neoforge-1.0.30%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "ab5ee0ca7e0cf05ff1d793584f4052f7a26f30bc902db06fe22bccb7231dfd44c46633b1114553f2acc918f71e856f534824c627c606bca90f336c51ccb2ea25"
+hash = "5b40dc1f8ecf383d7eabc8248186cc1cc789eae9ab02f83f75bef3cfe02fe12007e7962b67efff0701177cf186c6cd54e7130f079e103088e70c457f07b79a01"
 
 [update]
 [update.modrinth]
 mod-id = "lNDRiXkY"
-version = "FIBENnpb"
+version = "Efvt97uC"

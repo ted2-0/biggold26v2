@@ -1,13 +1,13 @@
 name = "Luminous: Monsters"
-filename = "Luminous Monsters V1.3.0 - NeoForge 1.21.1.jar"
+filename = "Luminous Monsters V1.3.1 - NeoForge 1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/TzC3nDsQ/versions/8fAkFPZf/Luminous%20Monsters%20V1.3.0%20-%20NeoForge%201.21.1.jar"
+url = "https://cdn.modrinth.com/data/TzC3nDsQ/versions/eRQ6VuD1/Luminous%20Monsters%20V1.3.1%20-%20NeoForge%201.21.1.jar"
 hash-format = "sha512"
-hash = "77fa11b5aae383f92f23ec4c598cf4cf81e663f7f67ed8694c7fe92c73334c40136e5b09fe441b0f438b64063acdd6b328f7694ad5625c2baa9ee7317223735d"
+hash = "73dff1ff8ae2e52e5bdad09533373903d779d63ab04a5b169b818a046d5e0ecf628a273900a22a94dab60f2641d980aa82aa1c91c52b2c4e0c34a551454115fe"
 
 [update]
 [update.modrinth]
 mod-id = "TzC3nDsQ"
-version = "8fAkFPZf"
+version = "eRQ6VuD1"

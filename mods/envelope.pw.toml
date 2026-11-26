@@ -1,13 +1,13 @@
 name = "Envelope"
-filename = "envelope-neoforge-1.21.1-0.8.0.jar"
+filename = "envelope-neoforge-1.21.1-0.8.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bINSbhYK/versions/7AGtjUTP/envelope-neoforge-1.21.1-0.8.0.jar"
+url = "https://cdn.modrinth.com/data/bINSbhYK/versions/6mpcJy5P/envelope-neoforge-1.21.1-0.8.2.jar"
 hash-format = "sha512"
-hash = "822da6b41e75552c3c26c6470f86c5e8ea7f3ecabca0ddfefe9cce87f455ade38c2357b5ec54b1442248c7d195ffa46d784dd7c44efcd1a363a773294ff2c64f"
+hash = "97dd1f16299d3a4f339c2b86f4fe37550c8dbf201c3ec42e6cbf8d3d6ddbfcb35d9c25f13e0a9865cad67b035b6aa466389b132e3ac020018c2d062d7f2bc710"
 
 [update]
 [update.modrinth]
 mod-id = "bINSbhYK"
-version = "7AGtjUTP"
+version = "6mpcJy5P"
