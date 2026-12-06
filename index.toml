@@ -33,6 +33,10 @@ file = "config/defaultoptions/extra/config/hoofprint.toml"
 hash = "3fb24e1eda97d5ef3a5c1948cf40bea377b341555c42d1616c16f1c820f36b8e"
 
 [[files]]
+file = "config/defaultoptions/extra/config/lambdynlights.toml"
+hash = "77c7c2b67c0d4cb1e64fb1c01ffed28941bd37939a17d8d55f3f70d3a0850245"
+
+[[files]]
 file = "config/defaultoptions/extra/config/netherexp-startup.toml"
 hash = "fe9a95277ae8f4211c33b32a3db15e6962286402d1e11a3ecdb8cccb8b67578c"
 
