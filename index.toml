@@ -370,6 +370,11 @@ hash = "199eccef1feb52becf70d7a85bd9fac71295ba86a6d676e074080d9720eb3cb8"
 metafile = true
 
 [[files]]
+file = "mods/configurable-difficulty.pw.toml"
+hash = "f69b0b1727320b33be877d13899b3b961ac7e0ae973fd0cfbcdda34b02abd189"
+metafile = true
+
+[[files]]
 file = "mods/configured.pw.toml"
 hash = "af4dc4828902eae1784568632a749fe9a442943f1570ac0ba3ea75e79934be41"
 metafile = true
@@ -565,11 +570,6 @@ hash = "03a2f273597c1d2bef87eaa60af9287d7d54ec68cc0a0d4b5b79e1497b16ad3e"
 metafile = true
 
 [[files]]
-file = "mods/enemy-echelons.pw.toml"
-hash = "d52400bbaf3f61b2f5da2efec6e7bd391d3967b1ead78dcf3e0b67f49761af72"
-metafile = true
-
-[[files]]
 file = "mods/enhanced-celestials-2-core.pw.toml"
 hash = "d8f6c0e0e7c3477ce3f193f7e6cf6e1512b1bb3239c119b3cc0866f18ac6a16c"
 metafile = true
@@ -707,11 +707,6 @@ metafile = true
 [[files]]
 file = "mods/golem-overhaul.pw.toml"
 hash = "1dd77e06dcd06a82bd5e635e0a10ff6fbcefd607fbda7cca542316c4f4c4ab74"
-metafile = true
-
-[[files]]
-file = "mods/gottschcore.pw.toml"
-hash = "fb99d520dcee03bc15ab563ba43c399905d32b4c4c87e01237f083a9548357f5"
 metafile = true
 
 [[files]]
@@ -1290,11 +1285,6 @@ hash = "7eb4975c58555111a7ddbc2d01b5d55a51585bf55b0145a6de1b6d90ef1a056c"
 metafile = true
 
 [[files]]
-file = "mods/stronger-mobs-below.pw.toml"
-hash = "49336375166afeb392b8aeec787db0a587c34c06b0d6032edcc6d59c2d530d60"
-metafile = true
-
-[[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
 hash = "3661ea8cde82e3d8a692344c4a9f8d31ad487e86f99d47a8b1189ff4eab71eeb"
 metafile = true
@@ -1446,7 +1436,7 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
+hash = "492daa3391b6079b541685db276007b286774bab3b9881505127b7aef6b3f16c"
 metafile = true
 
 [[files]]

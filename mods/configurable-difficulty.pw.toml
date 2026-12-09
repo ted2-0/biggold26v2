@@ -1,0 +1,13 @@
+name = "Configurable Difficulty"
+filename = "configurable-difficulty-neoforge-1.2.0.jar"
+side = "sever"
+
+[download]
+hash-format = "sha1"
+hash = "bf050110b3741a7715a74bdf7ec94f250add0787"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7454254
+project-id = 1428061
