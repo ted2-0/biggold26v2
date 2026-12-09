@@ -565,13 +565,8 @@ hash = "03a2f273597c1d2bef87eaa60af9287d7d54ec68cc0a0d4b5b79e1497b16ad3e"
 metafile = true
 
 [[files]]
-file = "mods/enemy-echelons-server.pw.toml"
-hash = "69511e4f645c9cd00b3fcfe4dae2508e315355196948f13b8dd896d1313d7400"
-metafile = true
-
-[[files]]
 file = "mods/enemy-echelons.pw.toml"
-hash = "f7764d7697b923f20870b58726435588085a937af949bc7d53aea02412f38766"
+hash = "d52400bbaf3f61b2f5da2efec6e7bd391d3967b1ead78dcf3e0b67f49761af72"
 metafile = true
 
 [[files]]
@@ -1295,13 +1290,8 @@ hash = "7eb4975c58555111a7ddbc2d01b5d55a51585bf55b0145a6de1b6d90ef1a056c"
 metafile = true
 
 [[files]]
-file = "mods/stronger-mobs-below-server.pw.toml"
-hash = "68efb03626228c954b0f4bbb8cb579abcc5749f1118da2435a3c900d8aa6b05f"
-metafile = true
-
-[[files]]
 file = "mods/stronger-mobs-below.pw.toml"
-hash = "cc0617c417fc85f8a4c9ad8453e70bc0636d720cc63e0e722c3232654c9319d3"
+hash = "49336375166afeb392b8aeec787db0a587c34c06b0d6032edcc6d59c2d530d60"
 metafile = true
 
 [[files]]

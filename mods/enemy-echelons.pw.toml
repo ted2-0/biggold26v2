@@ -1,13 +1,13 @@
 name = "Enemy Echelons"
-filename = "eechelonsapi-neoforge-1.21.1-1.1.0.jar"
-side = "client"
+filename = "eechelonsapi-server-neoforge-1.21.1-1.0.0.jar"
+side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9f071dc7f52ce301b182483a8fb074566ac66b2d"
+hash = "e8bac91aaad7ee543c39673500693c69edef6dc0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9447717
+file-id = 6863264
 project-id = 656060
