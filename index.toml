@@ -371,7 +371,7 @@ metafile = true
 
 [[files]]
 file = "mods/configurable-difficulty.pw.toml"
-hash = "f69b0b1727320b33be877d13899b3b961ac7e0ae973fd0cfbcdda34b02abd189"
+hash = "ee2336126fdf2dd6876a8ae5fd3af1df42a95951df66556f3ece7af450f36edd"
 metafile = true
 
 [[files]]
