@@ -14,4 +14,4 @@ version = "NDESCE0g"
 
 [option]
 optional = true
-description = "Disable this if you have performance issues\n\n(Not compatible with Chunks fade in)"
+description = "Disable this if you have performance issues"
