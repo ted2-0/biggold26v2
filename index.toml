@@ -1290,8 +1290,13 @@ hash = "7eb4975c58555111a7ddbc2d01b5d55a51585bf55b0145a6de1b6d90ef1a056c"
 metafile = true
 
 [[files]]
+file = "mods/stronger-mobs-below-server.pw.toml"
+hash = "68efb03626228c954b0f4bbb8cb579abcc5749f1118da2435a3c900d8aa6b05f"
+metafile = true
+
+[[files]]
 file = "mods/stronger-mobs-below.pw.toml"
-hash = "ace64f0b9928d1d37bc92b5e6deec11b82d85e8997ebf8652f0214f795dfc0a8"
+hash = "cc0617c417fc85f8a4c9ad8453e70bc0636d720cc63e0e722c3232654c9319d3"
 metafile = true
 
 [[files]]
