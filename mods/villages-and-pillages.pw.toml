@@ -1,13 +1,13 @@
 name = "Villages&Pillages"
-filename = "villagesandpillages-neoforge-2.0.0+mc1.21.1.jar"
+filename = "villagesandpillages-neoforge-2.0.1+mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/klXONLDA/versions/4wFzeVeV/villagesandpillages-neoforge-2.0.0%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/klXONLDA/versions/GfHsyvpo/villagesandpillages-neoforge-2.0.1%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "5454fa7d35cc24cd45dd149cd9ea3667bdeef7c0b44bf0bbd0686c97aa514be7c9aa89e63ea6727f64357eba7d2eff6340f481e87843089228a3fb329cfb6f6a"
+hash = "bed86828f08e9b53bfccbec489e3979a64951196e8dd6dd64c0376e5eceaf4733afe5ca0b9d2401a3db01fa04bbc712bd2a390a50cb9390dadaff11717ed84e2"
 
 [update]
 [update.modrinth]
 mod-id = "klXONLDA"
-version = "4wFzeVeV"
+version = "GfHsyvpo"

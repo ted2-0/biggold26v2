@@ -1,13 +1,13 @@
 name = "Hybrid Aquatic + Starcatcher Compatibility"
-filename = "hybrid_aquatic_starcatcher_compat-0.6.6.jar"
+filename = "hybrid_aquatic_starcatcher_compat-0.6.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "70c0500d939444e9d46cc81d48241d4ebbe4c3f8"
+hash = "dcebb631d737ae3060ef5a63cbd95b1cf0e283e5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10041126
+file-id = 10451159
 project-id = 1676380
