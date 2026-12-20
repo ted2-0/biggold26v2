@@ -220,7 +220,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
@@ -321,6 +321,11 @@ metafile = true
 [[files]]
 file = "mods/cerulean-advancements.pw.toml"
 hash = "2b7845971a55242ba0cab8bbb600be3901cc618608921d9d24ad315a95582d74"
+metafile = true
+
+[[files]]
+file = "mods/chandlers-workshop.pw.toml"
+hash = "817dcd2a0e7062345ec681473e88ee294762a10df71161c841f95384d1ed4b9a"
 metafile = true
 
 [[files]]
@@ -471,6 +476,16 @@ metafile = true
 [[files]]
 file = "mods/dangerous-mobs.pw.toml"
 hash = "819ee8d94c7077c8f7a462e951eb925b6e5e2a19a0715fa770a1e0e52181a7bb"
+metafile = true
+
+[[files]]
+file = "mods/darys-decoratives-curtains.pw.toml"
+hash = "2cfe16b3aa4a658fce0a2583c4c54b634e77770e67a4717719f78ab5f924c218"
+metafile = true
+
+[[files]]
+file = "mods/darys-decoratives-mosaic-glass.pw.toml"
+hash = "71d66e073f4e7e8e17014028a2b462148694beac319e6db1189d73db3fcdc947"
 metafile = true
 
 [[files]]
@@ -676,6 +691,11 @@ metafile = true
 [[files]]
 file = "mods/fruits-delight.pw.toml"
 hash = "c293050bd81b54250029d6226b041dea3c218a19bde32e9b8b6bccd5b00b95d1"
+metafile = true
+
+[[files]]
+file = "mods/furnies.pw.toml"
+hash = "48e3cdda0de8d242979227329cc146a23e5f6ed79db02b4b1301f090a0acc7c5"
 metafile = true
 
 [[files]]
@@ -971,6 +991,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
+metafile = true
+
+[[files]]
+file = "mods/more-lights.pw.toml"
+hash = "711a68d6c6e04abf38e522d9dfdc31b55f009b023a28fb2ac2b357b3be2f3905"
 metafile = true
 
 [[files]]
@@ -1424,8 +1449,28 @@ hash = "34d69c38fa5288fd98b473c3942011778ff99bf647e02a6d914bc1e46f2bcbbc"
 metafile = true
 
 [[files]]
+file = "mods/waterframes.pw.toml"
+hash = "5fc97345be61557600a07abb90684471418a08d706fda6da4aac9737dd1f0879"
+metafile = true
+
+[[files]]
+file = "mods/watermedia-binaries.pw.toml"
+hash = "19d60abf72f00720fea47bf86b787e4f5a586fbd161793f1a9dd993d6243892f"
+metafile = true
+
+[[files]]
+file = "mods/watermedia.pw.toml"
+hash = "b9b478884d88d6d7b3075352e1be08346bdb4006733207e5b2bde598ac5cd432"
+metafile = true
+
+[[files]]
 file = "mods/weaker-spiderwebs.pw.toml"
 hash = "8cd9b8183427a0714e9b5d0b7203b33b58c6a960c5c7e8993fbee04be183d358"
+metafile = true
+
+[[files]]
+file = "mods/weather-glass.pw.toml"
+hash = "7c66b48167885a9fd95d5cc5f666ad3fd301cc3f8f41642121f4ee90999253a7"
 metafile = true
 
 [[files]]

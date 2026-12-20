@@ -1,0 +1,13 @@
+name = "Dary's Decoratives: Curtains"
+filename = "dd_curtains-neoforge-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f2aa002ea2deeac6f9c17eea75fc1d7d235bfd29"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8732349
+project-id = 1352373

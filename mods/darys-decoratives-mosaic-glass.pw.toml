@@ -1,0 +1,13 @@
+name = "Dary's Decoratives:  Mosaic Glass"
+filename = "dd_mosaic_glass-neoforge-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cea05665bd6dc0c597adf66beed084b77cc61bc2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9003206
+project-id = 1333083
