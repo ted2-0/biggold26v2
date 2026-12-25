@@ -259,7 +259,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-biome-blend.pw.toml"
-hash = "4424fb6b74496c12fc9f54f96ae08e9fe0fb8fbaa7fcc567d7c962e090b434cb"
+hash = "98eac56d108325149bfcb02255919c56177f9f4b7876c4a4e8fbc25952f43195"
 metafile = true
 
 [[files]]
@@ -374,7 +374,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "87ca8367ebf5d193fe05d89d5ca5c7022ac806c41f033daf22d26664b068389e"
+hash = "6f3eff30e702ee9e35830f6cd050627d3e8128e8cca5ace0936f2d13fcdb6998"
 metafile = true
 
 [[files]]
@@ -514,12 +514,12 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "89bb38a37f75c2516ec4682bbef11ec9ac1d4705d9a09bcd38e9cfbae85fbc63"
+hash = "2d308454b4eb39e9dc96ea8ec87e50a416e2323c024b0f1dbd3d6050b39b30c2"
 metafile = true
 
 [[files]]
 file = "mods/double-doors.pw.toml"
-hash = "d3c6f05de0c03ad9782c7eeaca201d687a4ea8abeb2d3bff852786e7b00cad13"
+hash = "e5649168891d0d762b12617247df99259250a45a5413f6dc3b55e51ca1354584"
 metafile = true
 
 [[files]]
@@ -759,7 +759,7 @@ metafile = true
 
 [[files]]
 file = "mods/hybrid-aquatic-starcatcher-compatibility.pw.toml"
-hash = "b0198cb10e1fdb1672ad09c074c91f3685539341ecaf29cc08bcae7887855ea4"
+hash = "6969af9f8c8c11ba07f639b173096c3a6e5ace1626d4e67b5ceb884ab731357c"
 metafile = true
 
 [[files]]
@@ -794,7 +794,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-optimization.pw.toml"
-hash = "164e27f5786889088b07dedb2ba7642d11c4b58b10559ab374111ad3846fb65b"
+hash = "60c5e6afd6f18643d6c51f184526ebef65c6b0f2e24ac75e211fa0a15c4738d4"
 metafile = true
 
 [[files]]
@@ -984,7 +984,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
 metafile = true
 
 [[files]]
@@ -994,7 +994,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
+hash = "a6d31caa637ebc8c85f504093b244a7ce715b89ffb99b2a067d9e891498df93d"
 metafile = true
 
 [[files]]
@@ -1059,7 +1059,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "0196ee5518c70787a826002d03f57622e61a10948bfee65678c0b6fdc6df7fc4"
+hash = "b8c9dee31e12d97c6a726f6c82aa2400be8984b9994c9c13b6577c6c79a5e080"
 metafile = true
 
 [[files]]
@@ -1099,7 +1099,7 @@ metafile = true
 
 [[files]]
 file = "mods/ping-wheel.pw.toml"
-hash = "650330109d21831664d2ff597c7a90200eda69a1efaca4e9b0b6b6297ac3c364"
+hash = "49241e42a00e8c3620b0c8ac6ad804b6233544cb6b6edb8e5bf166766eb39128"
 metafile = true
 
 [[files]]
@@ -1164,7 +1164,7 @@ metafile = true
 
 [[files]]
 file = "mods/respawning-shulkers.pw.toml"
-hash = "2e29fab3a67f82b5c03ea604a19f55c778fc23f0cfe08566501d6162eba391e2"
+hash = "32f73259c2f43af7f84192a1bc555df85f99bf62a753f8cd309ef41680863075"
 metafile = true
 
 [[files]]
@@ -1264,7 +1264,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-options-api.pw.toml"
-hash = "b9f833d01dbb2428a2bba2abc092ec5439627206c6c598e5caf6f3a99fe7182e"
+hash = "af8c827eafc0f67905c084ea64e056325a4f8458298212924f8f2bcc6f4f54aa"
 metafile = true
 
 [[files]]
@@ -1304,7 +1304,7 @@ metafile = true
 
 [[files]]
 file = "mods/starcatcher.pw.toml"
-hash = "3695c10ac8248f89fb48911193c2f327e5a5391ec95fe6cf35d709498bc57a55"
+hash = "98701f8c5e3195e4398c0954a9053af09ae529f62d3afb44ce0ef4fad34231d6"
 metafile = true
 
 [[files]]
@@ -1384,7 +1384,7 @@ metafile = true
 
 [[files]]
 file = "mods/tt20.pw.toml"
-hash = "ce98dc12b85a95375bc3ca81736231a625f98cbaf537b73bda278df07ab70c02"
+hash = "c03408d0bc47c071d523b2ff3710a1a4ad3ce9d9c4ac3c3ba2b85575d59b80fc"
 metafile = true
 
 [[files]]

@@ -1,13 +1,13 @@
 name = "Respawning Shulkers"
-filename = "respawningshulkers-1.21.1-4.3.jar"
+filename = "respawningshulkers-1.21.1-4.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/gHCmhGUV/versions/60WQjjM6/respawningshulkers-1.21.1-4.3.jar"
+url = "https://cdn.modrinth.com/data/gHCmhGUV/versions/tMB1u4CU/respawningshulkers-1.21.1-4.4.jar"
 hash-format = "sha512"
-hash = "16033b4a675bfb15ed017d4bf76f5d42c0710535d5a501686d1dc53325af5e3234dac83670d43f706460874536cdb1ea5a164bf42019a493b37bb2786702b885"
+hash = "fae0da580d567209962ffd3f5c1014733a6ca66abb4374c04a0b7af60828d5c8a6a1ead87618651c7b1f2d95672f157dda4327a499221f3ccc93b790edf22230"
 
 [update]
 [update.modrinth]
 mod-id = "gHCmhGUV"
-version = "60WQjjM6"
+version = "tMB1u4CU"

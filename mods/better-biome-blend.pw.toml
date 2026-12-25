@@ -1,13 +1,13 @@
 name = "Better Biome Blend"
-filename = "betterbiomeblend-neoforge-1.21.1-1.4.1.jar"
+filename = "betterbiomeblend-neoforge-1.21.1-1.4.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8b182828d9014a85aef975ccd2f3929d029f5585"
+hash = "52fd43e1ad43f146d015d98e3a44578e80534f13"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8397016
+file-id = 10499310
 project-id = 446253
