@@ -1,13 +1,13 @@
 name = "Chandler's Workshop"
-filename = "chandlers-workshop-1.0.2-mc1.21.1-neoforge.jar"
+filename = "chandlers-workshop-1.0.3-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b28c8262b8bdf036ed9441be3d793163ed646267"
+hash = "004cb1c9ee9581889e011ed81efe89077658c0cf"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10248538
+file-id = 10615806
 project-id = 1841943
